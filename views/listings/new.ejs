@@ -1,0 +1,61 @@
+<% layout("./layouts/boilerplate.ejs") %> <!--//ejs-mate to export some common code to other file -->
+<div class="row">
+    <div class="col-8 offset-2">
+    <form action="/listings" method="post" novalidate class="needs-validation" enctype="multipart/form-data">
+        <div class="mb-3">
+            <label for="title" class="form-lable">Title:</label>
+            <input  
+                name="listing[title]"  
+                placeholder="enter title" 
+                type="text"
+                class="form-control" 
+                required
+            />
+            <div class="valid-feedback">
+                Looks good!
+            </div>
+        </div>
+        
+        <div class="mb-3">
+            <label for="description" class="form-lable">Description:</label>
+            <textarea 
+                name="listing[description]" 
+                placeholder="enter description" 
+                class="form-control" 
+                required
+            ></textarea>
+
+        </div>
+        
+        <!-- <div class="mb-3">
+            <label for="image" class="form-lable">Image:</label>
+            <input type="text" placeholder="enter image URL/Link" name="listing[image]"  class="form-control" >
+        </div> -->
+
+        <div class="mb-3">
+            <label for="image" class="form-lable">Upload listing Image:</label>
+            <input type="file" name="listing[image]"  class="form-control" >
+            <!-- required -->
+        </div>
+
+       <div class="row">
+         <div class="mb-3 col-4">
+            <label for="price" class="form-lable">Price:</label>
+            <input name="listing[price]" placeholder="enter price" class="form-control" >
+        </div>
+
+        <div class="mb-3 col-8">
+            <label for="country" class="form-lable">Country:</label>
+            <input type="text"  name="listing[country]" class="form-control" placeholder="enter country" required>
+        </div>
+       </div>
+
+        <div class="mb-3">
+            <label for="location" class="form-lable">Location:</label>
+            <input type="text" name="listing[location]" placeholder="enter location" class="form-control" >
+        </div>
+        <br> <br>
+        <button class="btn btn-dark">Add</button><br>
+    </form><br>
+    </div>
+</div>
